@@ -1,0 +1,16 @@
+[2026-05-07 20:30:29]
+EVENT         : ALLOCATION
+PATIENT ID    : 1
+BED TYPE      : ICU
+FREE UNITS    : 29
+LARGEST BLOCK : 12
+EXTERNAL FRAG : 58.62%
+--------------------------------------------------
+[2026-05-07 20:30:36]
+EVENT         : FREE
+PATIENT ID    : 1
+BED TYPE      : ICU
+FREE UNITS    : 32
+LARGEST BLOCK : 12
+EXTERNAL FRAG : 62.50%
+--------------------------------------------------
